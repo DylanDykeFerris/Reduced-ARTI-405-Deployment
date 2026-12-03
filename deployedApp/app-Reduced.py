@@ -12,7 +12,7 @@ import joblib
 import re
 
 st.set_page_config(
-    page_title="Used Vehicle Price Predictor - ARTI 405 Final Project - Group 1",
+    page_title="Used Vehicle Price Predictor - ARTI 405 Final Project - Group 1 - Reduced Model",
     layout="centered"
 )
 
