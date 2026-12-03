@@ -42,6 +42,6 @@ In the terminal, execute:
 py -m streamlit run deployedApp/app-Reduced.py
 ```
 
-Deployed Model can be found here: LINK
+Deployed Model can be found here: https://reduced-arti-405-deployment-tav3ht7q97dhwjyckpceef.streamlit.app/
 
 **Note:** Make sure Git LFS files have been downloaded successfully so the trained model files are available locally
