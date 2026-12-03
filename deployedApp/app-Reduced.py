@@ -75,7 +75,7 @@ except Exception as e:
 
 if not st.session_state.get("application_started", False):
 
-    st.title("Used Vehicle Price Predictor")
+    st.title("Used Vehicle Price Predictor - Reduced Model")
     st.subheader("ARTI 405 Final Project - Group 1")
 
     st.success("Model and preprocessing components loaded successfully.")
