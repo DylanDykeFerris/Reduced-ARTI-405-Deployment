@@ -1,13 +1,3 @@
-The README file must describe:
-1. Project overview and problem definition
-2. System features
-3. AI system architecture
-4. Installation instructions
-5. Application usage
-6. Evaluation summary
-7. Deployment link
-
-TEMP:
 ## Running the Application on Your Personal Computer
 
 ### 1. Install Python
@@ -28,7 +18,7 @@ Open the cloned folder in Visual Code Studio
 
 ### 4. Install Required Libraries
 
-Open a terminal in the project directory and run:
+Open a terminal in the project directory (the folder in which you cloned the repository) and run:
 
 ```bash
 py -m pip install -r deployedApp/requirements.txt
